@@ -1,0 +1,354 @@
+{
+  "project": "THE EXIT DOESN'T EXIST",
+  "generated_by": "project tooling (tools/fetch_polyhaven.py, tools/bake_textures.py, tools/gen_audio.py)",
+  "textures": [
+    {
+      "role": "floor",
+      "map": "Diffuse",
+      "file": "assets/textures/dirty_carpet/dirty_carpet_Diffuse_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_diff_1k.jpg",
+      "page": "https://polyhaven.com/a/dirty_carpet",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "b0ef2b248cb7dfa1d33f1b2215fb3b83e815527d4091a2c3a423bdcd63bef60a",
+      "bytes": 978020,
+      "asset_id": "dirty_carpet"
+    },
+    {
+      "role": "floor",
+      "map": "nor_gl",
+      "file": "assets/textures/dirty_carpet/dirty_carpet_nor_gl_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_nor_gl_1k.jpg",
+      "page": "https://polyhaven.com/a/dirty_carpet",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "ba96f6f098ac64456f4cc310469200ff702596a9070d2553f990da8f7b86d29f",
+      "bytes": 1089297,
+      "asset_id": "dirty_carpet"
+    },
+    {
+      "role": "floor",
+      "map": "Rough",
+      "file": "assets/textures/dirty_carpet/dirty_carpet_Rough_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_rough_1k.jpg",
+      "page": "https://polyhaven.com/a/dirty_carpet",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "a2e13692bd7e5af9875150130ce9904c11879e693e70753d417b93121cf65be4",
+      "bytes": 434062,
+      "asset_id": "dirty_carpet"
+    },
+    {
+      "role": "floor",
+      "map": "AO",
+      "file": "assets/textures/dirty_carpet/dirty_carpet_AO_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_ao_1k.jpg",
+      "page": "https://polyhaven.com/a/dirty_carpet",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "36222745d86f5b94be98f2bd03cb1d7aa653e0cf5167c100b13a27b26ded9fbd",
+      "bytes": 1157894,
+      "asset_id": "dirty_carpet"
+    },
+    {
+      "role": "wall",
+      "map": "Diffuse",
+      "file": "assets/textures/decrepit_wallpaper/decrepit_wallpaper_Diffuse_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_diff_1k.jpg",
+      "page": "https://polyhaven.com/a/decrepit_wallpaper",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "895823967eba5296c0928694d1299964aa1884184215c510515fb246f5bbe4ec",
+      "bytes": 814172,
+      "asset_id": "decrepit_wallpaper"
+    },
+    {
+      "role": "wall",
+      "map": "nor_gl",
+      "file": "assets/textures/decrepit_wallpaper/decrepit_wallpaper_nor_gl_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_nor_gl_1k.jpg",
+      "page": "https://polyhaven.com/a/decrepit_wallpaper",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "dcb75f00c055b23f82250ef5c7ced71a5e28e197a563ff69011d8deb2c45a83c",
+      "bytes": 691701,
+      "asset_id": "decrepit_wallpaper"
+    },
+    {
+      "role": "wall",
+      "map": "Rough",
+      "file": "assets/textures/decrepit_wallpaper/decrepit_wallpaper_Rough_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_rough_1k.jpg",
+      "page": "https://polyhaven.com/a/decrepit_wallpaper",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "25dd0dfc2021fe98fa40fbeaed8e634e420c2a34fa9227f36525d56b01cec22d",
+      "bytes": 402582,
+      "asset_id": "decrepit_wallpaper"
+    },
+    {
+      "role": "wall",
+      "map": "AO",
+      "file": "assets/textures/decrepit_wallpaper/decrepit_wallpaper_AO_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_ao_1k.jpg",
+      "page": "https://polyhaven.com/a/decrepit_wallpaper",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "8aeb11915fe479837a58ea4fa5807adae325843e1b6a0a978ce4593035f3fac0",
+      "bytes": 454453,
+      "asset_id": "decrepit_wallpaper"
+    },
+    {
+      "role": "ceiling",
+      "map": "Diffuse",
+      "file": "assets/textures/ceiling_interior/ceiling_interior_Diffuse_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceiling_interior/ceiling_interior_diff_1k.jpg",
+      "page": "https://polyhaven.com/a/ceiling_interior",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "c1244254ba65f3a570dfc88bad740dffffb62c02eb4ff5cd9a981546d0d6f653",
+      "bytes": 641403,
+      "asset_id": "ceiling_interior"
+    },
+    {
+      "role": "ceiling",
+      "map": "nor_gl",
+      "file": "assets/textures/ceiling_interior/ceiling_interior_nor_gl_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceiling_interior/ceiling_interior_nor_gl_1k.jpg",
+      "page": "https://polyhaven.com/a/ceiling_interior",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "9fc6773f2f87da578152a50350d5485fb0d96058b3367136e27e0c37abaa71f2",
+      "bytes": 1263270,
+      "asset_id": "ceiling_interior"
+    },
+    {
+      "role": "ceiling",
+      "map": "Rough",
+      "file": "assets/textures/ceiling_interior/ceiling_interior_Rough_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceiling_interior/ceiling_interior_rough_1k.jpg",
+      "page": "https://polyhaven.com/a/ceiling_interior",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "8f95f6f601b73f3174e4e65e135934395f9c78b35a6fc97c905d88774af99c48",
+      "bytes": 511310,
+      "asset_id": "ceiling_interior"
+    },
+    {
+      "role": "ceiling",
+      "map": "AO",
+      "file": "assets/textures/ceiling_interior/ceiling_interior_AO_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceiling_interior/ceiling_interior_ao_1k.jpg",
+      "page": "https://polyhaven.com/a/ceiling_interior",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "fddc11d791a570c662f57e516f1aeb2ca91177b38e2c65477393b4bf0ed371bc",
+      "bytes": 609183,
+      "asset_id": "ceiling_interior"
+    },
+    {
+      "role": "concrete",
+      "map": "Diffuse",
+      "file": "assets/textures/concrete_floor_02/concrete_floor_02_Diffuse_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg",
+      "page": "https://polyhaven.com/a/concrete_floor_02",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5",
+      "bytes": 776097,
+      "asset_id": "concrete_floor_02"
+    },
+    {
+      "role": "concrete",
+      "map": "nor_gl",
+      "file": "assets/textures/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg",
+      "page": "https://polyhaven.com/a/concrete_floor_02",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "fcda391b57a816d646ae15544688be53790478da5cd48dbe514b3c6901415e61",
+      "bytes": 192757,
+      "asset_id": "concrete_floor_02"
+    },
+    {
+      "role": "concrete",
+      "map": "Rough",
+      "file": "assets/textures/concrete_floor_02/concrete_floor_02_Rough_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_rough_1k.jpg",
+      "page": "https://polyhaven.com/a/concrete_floor_02",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "c7f026a611b7859903c61ec7fd4574944157223e9e7796413dd6e2a66eaeac7a",
+      "bytes": 318550,
+      "asset_id": "concrete_floor_02"
+    },
+    {
+      "role": "concrete",
+      "map": "AO",
+      "file": "assets/textures/concrete_floor_02/concrete_floor_02_AO_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_ao_1k.jpg",
+      "page": "https://polyhaven.com/a/concrete_floor_02",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "93bcfcebe7adcca531d0dfdc69f08e6b26b3005f15ce7879d099289233b0ace6",
+      "bytes": 376977,
+      "asset_id": "concrete_floor_02"
+    },
+    {
+      "role": "metal",
+      "map": "Diffuse",
+      "file": "assets/textures/green_metal_rust/green_metal_rust_Diffuse_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_diff_1k.jpg",
+      "page": "https://polyhaven.com/a/green_metal_rust",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "4509ab0cb1cf6bf9b9f970450a41f83ebd9bff178006deae568ff34b404856fc",
+      "bytes": 212088,
+      "asset_id": "green_metal_rust"
+    },
+    {
+      "role": "metal",
+      "map": "nor_gl",
+      "file": "assets/textures/green_metal_rust/green_metal_rust_nor_gl_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_nor_gl_1k.jpg",
+      "page": "https://polyhaven.com/a/green_metal_rust",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "8ecb28b0ea4026b740ce492e3f606f61a76bdce1f78cb2e29287bf9a56c54a80",
+      "bytes": 121379,
+      "asset_id": "green_metal_rust"
+    },
+    {
+      "role": "metal",
+      "map": "Rough",
+      "file": "assets/textures/green_metal_rust/green_metal_rust_Rough_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_rough_1k.jpg",
+      "page": "https://polyhaven.com/a/green_metal_rust",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "f214f22608dd75aa3e7b4da8bffac97c344cbacbc50f49ba0beb0236701a622c",
+      "bytes": 124360,
+      "asset_id": "green_metal_rust"
+    },
+    {
+      "role": "metal",
+      "map": "AO",
+      "file": "assets/textures/green_metal_rust/green_metal_rust_AO_1k.jpg",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_ao_1k.jpg",
+      "page": "https://polyhaven.com/a/green_metal_rust",
+      "licence": "CC0 1.0 (Poly Haven)",
+      "sha256": "3a6becabbe4b66c169e1a7216234b30bb561c011d24f2ed93529bb712fbfbdcc",
+      "bytes": 354331,
+      "asset_id": "green_metal_rust"
+    }
+  ],
+  "audio": [
+    {
+      "file": "assets/audio/amb_fluorescent_hum.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "b205b5405d4f0af0eb7a063099ffe1351fcb15808fce4f47e502f0c56d9f2a75",
+      "bytes": 264644
+    },
+    {
+      "file": "assets/audio/amb_portal_hum.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "93b244db1b1107323b6f972650375c57a649615c1248fc12e1432fee06a3c0bc",
+      "bytes": 352844
+    },
+    {
+      "file": "assets/audio/amb_ventilation.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "322a39a6a4fdf984130925f4a24194f09a0f97a8236295929ed5a40eb778f1a6",
+      "bytes": 352844
+    },
+    {
+      "file": "assets/audio/mon_breath.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "108f14c000517c9230154df7a4226ff2c2b4b1b9d453d8eb831160442382d658",
+      "bytes": 132344
+    },
+    {
+      "file": "assets/audio/mon_growl.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "f939d160197ec1910a10bb7bc21f34a078f96cbffbd2d2bfc4bafe543f1f1206",
+      "bytes": 105884
+    },
+    {
+      "file": "assets/audio/sfx_battery_click.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "465920fda6eac145d2b765b531e2f49ff10f5484e9924224028e969b3e6a0436",
+      "bytes": 11068
+    },
+    {
+      "file": "assets/audio/sfx_buzz_flicker.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "ca870af95ae64f805f2b830adbc95a9fd33774b58c6d1f95d232649815a9c07b",
+      "bytes": 39734
+    },
+    {
+      "file": "assets/audio/sfx_door_creak.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "4bd6319dbfea3f083707b57537829d87e2ce30d6bf64f94b656bc15f2edd0e28",
+      "bytes": 79424
+    },
+    {
+      "file": "assets/audio/sfx_heartbeat.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "fd4ba76a92ec7a9c87aa24c817198d3f618bc65b9965fea977caf2c173adcbb3",
+      "bytes": 48554
+    },
+    {
+      "file": "assets/audio/sfx_pickup_chime.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "57910d4050968172e175b1ed1bbef1383f89c8a8f516ff26406407fb38fe421e",
+      "bytes": 52964
+    },
+    {
+      "file": "assets/audio/step_carpet.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "255cab4d6a0f7d1e5ab41447508788e20641c0c26f1e5ce95696b156e1af54bb",
+      "bytes": 15478
+    },
+    {
+      "file": "assets/audio/step_concrete.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "107f23c4bfd695d59d9f7afa93dbd080c121bdfbac031b5c260c84b9c0ba0cd4",
+      "bytes": 15478
+    },
+    {
+      "file": "assets/audio/step_metal.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "afdbfc0dbcf3e252be448ecc02948cea4e9b379d27deac4e78139c05a769514d",
+      "bytes": 15478
+    },
+    {
+      "file": "assets/audio/step_wet.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "6c8ed8d7814fe183c5a83103656c620063212b478201b4817232cef82ff50040",
+      "bytes": 15478
+    },
+    {
+      "file": "assets/audio/ui_tick.wav",
+      "source": "Generated by tools/gen_audio.py (original, numpy synthesis)",
+      "licence": "Original work of this project",
+      "sha256": "50e25cd26cdd78c4a42ead442cad7fc4032db15a313005ad00e032aea035cfbd",
+      "bytes": 2690
+    }
+  ],
+  "fonts": [
+    {
+      "file": "assets/fonts/SpecialElite-Regular.ttf",
+      "source": "npm @fontsource/special-elite 6.0.0 (woff2 -> ttf)",
+      "licence": "SIL Open Font License 1.1",
+      "sha256": "a776cbe2da8dcfd34894c62a1120088bd8fc22ef7de05782ff136081f2431b85",
+      "bytes": 116316
+    },
+    {
+      "file": "assets/fonts/LiberationMono-Regular.ttf",
+      "source": "Debian fonts-liberation (fallback)",
+      "licence": "SIL Open Font License 1.1"
+    }
+  ],
+  "models": [
+    {
+      "file": "(procedural)",
+      "source": "horror/monster.py, player/flashlight.py",
+      "licence": "Original work of this project"
+    }
+  ]
+}
